@@ -50,3 +50,5 @@ footer{padding:36px 24px;display:flex;flex-wrap:wrap;gap:12px 32px;justify-conte
 .row{padding:14px 0}.row span:first-child{font-size:30px}.cwrap{gap:80px}
 .tiles{gap:24px 16px}.tiles a{flex-basis:220px}.tiles img{height:460px}.tiles a.w img{height:auto;aspect-ratio:2/1}.tiles p{font-size:30px}
 }
+.logo{display:block;width:132px;height:38px;background:url(images/logo.png) no-repeat left center/contain;font-size:0;line-height:0;color:transparent;overflow:hidden}
+@media(min-width:800px){.logo{width:180px;height:52px;font-size:0}}
